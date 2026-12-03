@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des clients</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Gestion des Clients</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="clients.html">Clients</a></li>
+            <li><a href="commandes.html">Commandes</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h2>Ajouter un client</h2>
+
+        <form action="ajouter_client.php" method="POST">
+
+            <label for="nom">Nom et prénom :</label>
+            <input type="text" id="nom" name="nom" required>
+
+            <label for="telephone">Téléphone :</label>
+            <input type="tel" id="telephone" name="telephone"
+                   placeholder="+225 01234567" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email">
+
+            <button type="submit">Ajouter le client</button>
+
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Gestion de Pressing</p>
+</footer>
+
+</body>
+</html>
