@@ -3,7 +3,6 @@ name: CI - Gestion Pressing
 on:
   push:
     branches: ["master", "main", "feature/**"]
-
   pull_request:
     branches: ["master", "main"]
 
@@ -25,4 +24,4 @@ jobs:
         run: find . -name "*.php" -exec php -l {} +
 
       - name: Lancer les tests
-        run: php tests/run.php
+        run: php tests/test.php
