@@ -1,12 +1,10 @@
-
 name: CI - Gestion Pressing
 
 on:
   push:
-    branches: [ "master", "main", "feature/**" ]
-
+    branches: ["master", "main", "feature/**"]
   pull_request:
-    branches: [ "master", "main" ]
+    branches: ["master", "main"]
 
 jobs:
   tests:
@@ -19,11 +17,11 @@ jobs:
       - name: Configurer PHP
         uses: shivammathur/setup-php@v2
         with:
-          php-version: '8.2'
+          php-version: "8.2"
           coverage: none
 
       - name: Vérifier la syntaxe PHP
         run: find . -name "*.php" -exec php -l {} +
 
       - name: Lancer les tests
-        run: php run.php
+        run: php tests/test.php
